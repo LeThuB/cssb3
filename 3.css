@@ -1,0 +1,14 @@
+input{
+    width: 50%;
+}
+textarea{
+    width: 50%;
+
+}
+button{
+    width: 50%;
+    background-color: rgb(69, 168, 69);
+    color: beige;
+    border: 0;
+    padding: 5px;
+}
